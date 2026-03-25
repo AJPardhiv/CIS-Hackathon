@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700&display=swap");
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-command-bg text-zinc-100 antialiased;
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Inter", "Poppins", "Segoe UI", sans-serif;
+  background-image:
+    radial-gradient(circle at 5% -5%, rgba(0, 194, 255, 0.17), transparent 30%),
+    radial-gradient(circle at 95% 120%, rgba(255, 215, 0, 0.08), transparent 35%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.02) 0%, rgba(10, 14, 20, 0.96) 50%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.02),
+      rgba(255, 255, 255, 0.02) 1px,
+      transparent 1px,
+      transparent 36px
+    );
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  border-radius: 1rem;
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: #121821;
+  color: #e2e8f0;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}

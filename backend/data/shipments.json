@@ -1,0 +1,50 @@
+[
+  {
+    "id": "IND-2001",
+    "origin": "Hyderabad",
+    "destination": "Bangalore",
+    "priority": "High",
+    "currentRouteId": "R-HYD-BLR-01",
+    "currentIndex": 0,
+    "traffic": 28,
+    "weather": 20,
+    "delayHistory": 18,
+    "costPerKm": 32
+  },
+  {
+    "id": "IND-2002",
+    "origin": "Mumbai",
+    "destination": "Delhi",
+    "priority": "High",
+    "currentRouteId": "R-BOM-DEL-01",
+    "currentIndex": 0,
+    "traffic": 30,
+    "weather": 24,
+    "delayHistory": 22,
+    "costPerKm": 35
+  },
+  {
+    "id": "IND-2003",
+    "origin": "Chennai",
+    "destination": "Kolkata",
+    "priority": "Medium",
+    "currentRouteId": "R-MAA-CCU-01",
+    "currentIndex": 0,
+    "traffic": 26,
+    "weather": 23,
+    "delayHistory": 20,
+    "costPerKm": 30
+  },
+  {
+    "id": "IND-2004",
+    "origin": "Bangalore",
+    "destination": "Delhi",
+    "priority": "Low",
+    "currentRouteId": "R-BLR-DEL-01",
+    "currentIndex": 0,
+    "traffic": 27,
+    "weather": 18,
+    "delayHistory": 19,
+    "costPerKm": 31
+  }
+]
